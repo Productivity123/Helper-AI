@@ -16,3 +16,8 @@ The repository is the maintained source of truth. Record verified outcomes and a
 ## Repository status
 
 The repository was empty when initialized. The initial agent instructions and context index were added from the user's supplied master prompt. No application code or independent project has been identified yet.
+
+
+## Automatic context synchronization
+
+Every chat is reviewed, and all work performed is automatically recorded in the relevant repository context and handoff before the final response. The agent must verify GitHub updates and report any work that remains unsynced. See [AGENTS.md](AGENTS.md), Section 5.
