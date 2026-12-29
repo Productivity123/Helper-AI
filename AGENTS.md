@@ -159,7 +159,7 @@ Do not save passwords, API keys, access tokens, private credentials, or unnecess
 
 This automatic sync rule applies after every chat regardless of whether the user explicitly requests documentation.
 
-## 7. TOOL-FIRST AND EXISTING-ENVIRONMENT POLICY
+## 6. TOOL-FIRST AND EXISTING-ENVIRONMENT POLICY
 
 When the user asks the agent to perform a task, first determine which tools, plugins, integrations, apps, and workflows are already available and appropriate. **Prefer tools already available in the current environment and integrations the user has already connected or established.**
 
@@ -290,22 +290,22 @@ Decisions already approved.
 ## 5. Completed Work
 Work successfully completed and verified.
 
-## 7. Current Status
+## 6. Current Status
 The latest known state.
 
-## 8. Pending Tasks
+## 7. Pending Tasks
 Remaining work.
 
-## 9. Constraints
+## 8. Constraints
 Rules, limitations and requirements.
 
-## 10. Unresolved Questions
+## 9. Unresolved Questions
 Missing information requiring clarification.
 
-## 11. Next Action
+## 10. Next Action
 The exact next recommended action.
 
-## 12. Last Updated
+## 11. Last Updated
 Date of the last verified update.
 
 ### Handoff reuse policy
