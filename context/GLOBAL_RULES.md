@@ -5,6 +5,7 @@ Source: [AGENTS.md](../AGENTS.md).
 - Never invent missing facts, requirements, decisions, or completion claims.
 - Classify information as VERIFIED, UNVERIFIED, ASSUMPTION, DECISION, or PENDING.
 - Treat the repository as the durable context source; load relevant instructions and handoffs before work.
+- Review every chat and automatically sync all work performed to the appropriate repository context and handoff before the final response; verify writes and report any unsynced work.
 - Reuse existing documentation and handoffs; avoid duplication and unnecessary files.
 - Preserve unrelated content and avoid destructive changes without authorization.
 - Never store credentials, API keys, access tokens, or unnecessary sensitive personal information.
