@@ -20,17 +20,18 @@ Create a compact GitHub-based source of truth for agent instructions, project co
 
 ## 5. Completed Work
 - Created `AGENTS.md` from the supplied master prompt. GitHub confirmed commit `a4e55ba4ee7b381d93c4451148400ac2398bc276`.
-- Initial repository inspection completed.
+- Created `README.md`, `context/INDEX.md`, `context/PROJECT_REGISTRY.md`, `context/GLOBAL_RULES.md`, `context/DECISIONS.md`, and this handoff.
+- Verified the root, context, and handoff directory listings and fetched the contents of all initialized files from the default branch.
 
 ## 6. Current Status
-- Bootstrap in progress.
-- Context/navigation files and this handoff are being initialized.
+- Initial agent repository bootstrap completed and verified on the default branch.
 - No independent software project or application scope has been established.
+- The repository is ready for a future project/topic to be registered when the user defines it.
 
 ## 7. Pending Tasks
-- Verify all initial files on the default branch.
 - Identify and register a separate project only when the user establishes one.
 - On future startup, load the repository instructions, context index, registry, and relevant handoff before continuing.
+- Update the relevant context and handoff after each substantive task, following `AGENTS.md`.
 
 ## 8. Constraints
 - Follow [AGENTS.md](../AGENTS.md), especially its zero-assumption, minimal documentation, security, and verification requirements.
@@ -41,7 +42,7 @@ Create a compact GitHub-based source of truth for agent instructions, project co
 - What independent project(s), if any, should this repository manage? Not required for the agent bootstrap itself.
 
 ## 10. Next Action
-Verify the new files in GitHub and report the bootstrap result.
+When a project/topic is provided, inspect its requirements and context, register it, and create/update only the documentation needed for continuity.
 
 ## 11. Last Updated
 2026-12-29
