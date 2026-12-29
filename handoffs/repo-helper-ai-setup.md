@@ -23,6 +23,7 @@ Create a compact GitHub-based source of truth for agent instructions, project co
 - Created `README.md`, `context/INDEX.md`, `context/PROJECT_REGISTRY.md`, `context/GLOBAL_RULES.md`, `context/DECISIONS.md`, and this handoff.
 - Verified the root, context, and handoff directory listings and fetched the contents of all initialized files from the default branch.
 - Added a mandatory automatic end-of-chat context synchronization clause so every chat is reviewed and all work performed is recorded in the appropriate repository documents before the final response.
+- Added a tool-first and existing-environment policy: use built-in tools and already-connected integrations first; obtain approval before introducing unfamiliar apps, platforms, accounts, workspaces, or plugins.
 
 ## 6. Current Status
 - Initial agent repository bootstrap completed and verified on the default branch.
@@ -33,9 +34,10 @@ Create a compact GitHub-based source of truth for agent instructions, project co
 - Identify and register a separate project only when the user establishes one.
 - On future startup, load the repository instructions, context index, registry, and relevant handoff before continuing.
 - Apply the mandatory every-chat review and synchronization rule in Section 5 of `AGENTS.md`; record all work performed, verify GitHub writes, and report any unsynced work.
+- Follow Section 6 of `AGENTS.md`: prefer existing tools and integrations, and ask before introducing unfamiliar apps or platforms.
 
 ## 8. Constraints
-- Follow [AGENTS.md](../AGENTS.md), especially its zero-assumption, mandatory every-chat synchronization, minimal documentation, security, and verification requirements.
+- Follow [AGENTS.md](../AGENTS.md), especially its zero-assumption, mandatory every-chat synchronization, tool-first platform selection, minimal documentation, security, and verification requirements.
 - Do not claim that subagents ran unless actually supported.
 - Do not store secrets or make destructive changes without authorization.
 
