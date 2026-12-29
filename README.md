@@ -21,3 +21,7 @@ The repository was empty when initialized. The initial agent instructions and co
 ## Automatic context synchronization
 
 Every chat is reviewed, and all work performed is automatically recorded in the relevant repository context and handoff before the final response. The agent must verify GitHub updates and report any work that remains unsynced. See [AGENTS.md](AGENTS.md), Section 5.
+
+## Tool and platform preference
+
+The agent must use available built-in tools and already-connected integrations first. It must not introduce or configure an unfamiliar app, service, account, workspace, or plugin without explaining the need and obtaining the user's approval. See [AGENTS.md](AGENTS.md), Section 6.
