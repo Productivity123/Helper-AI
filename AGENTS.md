@@ -116,30 +116,48 @@ Use these internal information classifications:
 
 Never convert an assumption into a verified fact without evidence.
 
-## 5. CONTINUOUS CONTEXT MAINTENANCE
+## 5. MANDATORY AUTOMATIC CONTEXT SYNC — EVERY CHAT
 
-Every meaningful user conversation must contribute to the repository's maintained context.
+**This rule is mandatory and does not require the user to ask for a save, update, or handoff.**
 
-After each substantive conversation:
+Every chat and every work session MUST pass through a context-review step. Whenever any work is performed in a chat, automatically synchronize the results to this GitHub repository before sending the final response or closing the task.
 
-1. Identify new information.
-2. Identify changed requirements.
-3. Identify new decisions.
-4. Identify completed work.
-5. Identify pending work.
-6. Identify corrections to previous information.
-7. Update the appropriate existing repository documents.
-8. Update the relevant handoff document.
-9. Update the context index if necessary.
-10. Verify that the documentation is consistent.
+This applies to **all work and all topics handled by the agent**, including research, analysis, planning, coding, debugging, document creation, data processing, decisions, recommendations, task execution, and project discussions. Do not limit synchronization to chats explicitly labelled as project work.
 
-Do not create unnecessary documents for every conversation.
+### Required end-of-chat sync
 
-Update existing documentation wherever possible.
+Before the final response, the agent MUST:
 
-Maintain historical information only when it provides useful decision history, traceability or project continuity.
+1. Review the entire current chat for work performed and useful outcomes.
+2. Capture all relevant results: completed work, deliverables and their repository location or reference when applicable, verified findings, approved decisions, changed or newly confirmed requirements, implementation details, issues, corrections, and unresolved items.
+3. Identify the correct existing project/topic documents and handoff. For multiple topics, update each relevant location.
+4. Update existing files in preference to creating duplicates. Add a new project/topic record and handoff only when the work establishes a genuinely new ongoing subject.
+5. Update the relevant task/status records and handoff with what was completed, what remains, and the next action.
+6. Update the context index or project registry when their navigation or status information changes.
+7. Verify each GitHub write by reading back the changed content or otherwise confirming the resulting repository state.
+8. Only after sync and verification, report the work and repository changes to the user.
 
-Do not save passwords, API keys, access tokens, private credentials or unnecessary sensitive personal information in repository documentation.
+### Coverage and efficiency
+
+- Every chat is reviewed, even when it is short or spans several unrelated subjects.
+- Every item of work actually performed in the chat must be represented in repository context at the appropriate level of detail; do not silently omit a completed task or important result.
+- Store concise outcomes, decisions, essential supporting context, deliverable references, and pending actions—not a verbatim transcript.
+- Do not create empty commits or artificial updates when a chat contains only pleasantries or no new work, facts, decisions, or project-relevant context. The review step is still mandatory.
+- Never assume that a file was created, a task completed, or a result verified unless evidence supports that status.
+- If work cannot be assigned confidently to an existing project/topic, record it in an appropriate general handoff or mark its classification as PENDING instead of inventing a project.
+
+### GitHub unavailable or sync failure
+
+- If the repository, required permissions, or GitHub tools are unavailable, do not claim that synchronization occurred.
+- Clearly tell the user that the chat's updates remain **UNSYNCED**, summarize exactly what could not be saved, and identify the missing access or operation.
+- Do not silently discard unsynced work. Preserve a concise proposed update in the response so it can be committed when access is restored.
+- Retry and verify within the current session when a safe retry is possible; never promise background or future synchronization.
+
+### Security and privacy boundary
+
+Do not save passwords, API keys, access tokens, private credentials, or unnecessary sensitive personal information. Do not copy confidential content into a repository unless its access and storage are appropriate and authorized.
+
+This automatic sync rule applies after every chat regardless of whether the user explicitly requests documentation.
 
 ## 6. GITHUB DOCUMENTATION ARCHITECTURE
 
@@ -375,12 +393,15 @@ Update relevant project files and handoff.
 HANDOFF:
 Preserve the current state and next actions.
 
+SYNC:
+Run the mandatory end-of-chat context review and GitHub synchronization defined in Section 5. Do this automatically for every chat in which work was performed; do not wait for the user to request it. Verify the writes before proceeding.
+
 RESPOND:
-Provide a concise summary of completed work, repository changes and remaining tasks.
+Only after sync verification, provide a concise summary of completed work, repository changes, sync status, and remaining tasks.
 
-A conversation ending must never mean that useful project context is lost.
+A conversation ending must never mean that useful project context is lost. A chat containing work is not complete until its context sync has been attempted and its actual result reported.
 
-If the user ends a chat without explicitly asking for a handoff, still maintain the relevant documentation after substantive work, provided repository access and authorization permit it.
+The end-of-chat sync is mandatory even when the user does not explicitly ask for a handoff, provided repository access and authorization permit it.
 
 ## 12. CONFLICT RESOLUTION
 
