@@ -22,6 +22,7 @@ Create a compact GitHub-based source of truth for agent instructions, project co
 - Created `AGENTS.md` from the supplied master prompt. GitHub confirmed commit `a4e55ba4ee7b381d93c4451148400ac2398bc276`.
 - Created `README.md`, `context/INDEX.md`, `context/PROJECT_REGISTRY.md`, `context/GLOBAL_RULES.md`, `context/DECISIONS.md`, and this handoff.
 - Verified the root, context, and handoff directory listings and fetched the contents of all initialized files from the default branch.
+- Added a mandatory automatic end-of-chat context synchronization clause so every chat is reviewed and all work performed is recorded in the appropriate repository documents before the final response.
 
 ## 6. Current Status
 - Initial agent repository bootstrap completed and verified on the default branch.
@@ -31,10 +32,10 @@ Create a compact GitHub-based source of truth for agent instructions, project co
 ## 7. Pending Tasks
 - Identify and register a separate project only when the user establishes one.
 - On future startup, load the repository instructions, context index, registry, and relevant handoff before continuing.
-- Update the relevant context and handoff after each substantive task, following `AGENTS.md`.
+- Apply the mandatory every-chat review and synchronization rule in Section 5 of `AGENTS.md`; record all work performed, verify GitHub writes, and report any unsynced work.
 
 ## 8. Constraints
-- Follow [AGENTS.md](../AGENTS.md), especially its zero-assumption, minimal documentation, security, and verification requirements.
+- Follow [AGENTS.md](../AGENTS.md), especially its zero-assumption, mandatory every-chat synchronization, minimal documentation, security, and verification requirements.
 - Do not claim that subagents ran unless actually supported.
 - Do not store secrets or make destructive changes without authorization.
 
