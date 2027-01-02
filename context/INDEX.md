@@ -8,6 +8,8 @@ Read [../AGENTS.md](../AGENTS.md) first.
 | [GLOBAL_RULES.md](GLOBAL_RULES.md) | Cross-project operating constraints |
 | [DECISIONS.md](DECISIONS.md) | Approved decisions and rationale |
 | [../handoffs/repo-helper-ai-setup.md](../handoffs/repo-helper-ai-setup.md) | Latest setup handoff |
+| [../handoffs/dgca-rpto-madhya-pradesh-rpc.md](../handoffs/dgca-rpto-madhya-pradesh-rpc.md) | DGCA RPTO research handoff |
+| [../handoffs/india-maritime-mba-research.md](../handoffs/india-maritime-mba-research.md) | India maritime MBA shortlist and eligibility checks |
 
 ## Context loading
 
